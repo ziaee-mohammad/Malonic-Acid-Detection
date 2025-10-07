@@ -1,0 +1,18 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+_pycache_/
+*.pyc
+
+# Data / models (local only)
+Datasets/
+Models/
+*.pkl
+*.h5
+*.pt
+*.onnx
+*.csv
+
+# VSCode
+.vscode/
